@@ -7,87 +7,86 @@
 <meta name="description" content="Yexin Liu at HKUST. Multimodal understanding, image and video generation, and reward modeling.">
 <title>Demos · Yexin Liu</title>
 <link rel="stylesheet" href="style.css">
-<script defer src="language.js"></script>
 </head>
 <body>
-<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="zh-CN">跳至正文</span></a><header><nav class="wrap"><a href="index.html"><span lang="en">Home</span><span lang="zh-CN">首页</span></a><a href="index.html#highlights"><span lang="en">News</span><span lang="zh-CN">动态</span></a><a href="publications.html"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a><a href="demos.html" aria-current="page"><span lang="en">Demos</span><span lang="zh-CN">演示</span></a><button type="button" id="language" aria-label="切换到中文">中文</button></nav></header>
+<a class="skip" href="#main">Skip to content</a><header><nav class="wrap"><a href="index.html">Home</a><a href="index.html#highlights">News</a><a href="publications.html">Publications</a><a href="demos.html" aria-current="page">Demos</a></nav></header>
 <main id="main" class="wrap"><h1>
-<span lang="en">Research demos</span><span lang="zh-CN">研究演示</span>
+Research demos
 </h1>
 <div class="jump">
-<a href="#viddub">VidDub</a> <a href="#omnigen2">OmniGen2</a> <a href="#alignvid">AlignVid</a> <a href="#case-edits">EditThinker</a> <a href="#case-shots">VideoGen-of-Thought</a> <a href="#case-goals">SolveEdit</a><a href="#scene-text"><span lang="en">Scene text</span><span lang="zh-CN">场景文字</span></a>
+<a href="#viddub">VidDub</a> <a href="#omnigen2">OmniGen2</a> <a href="#alignvid">AlignVid</a> <a href="#case-edits">EditThinker</a> <a href="#case-shots">VideoGen-of-Thought</a> <a href="#case-goals">SolveEdit</a><a href="#scene-text">Scene text</a>
 <a href="#talkvid">TalkVid</a>
 </div>
 <article id="viddub" class="demo"><h2>VidDub</h2>
-<p><span lang="en">Compare the original performance with the same speaker dubbed to a new recording. Play the clips with sound.</span><span lang="zh-CN">打开声音，分别播放原始表演和换上新录音后的配音结果，观察人物口型。</span></p>
+<p>Compare the original performance with the same speaker dubbed to a new recording. Play the clips with sound.</p>
 <div class="pair">
-<figure><video controls preload="none" playsinline aria-label="VidDub source" poster="media/viddub.jpg" src="media/viddub-source.mp4"></video><figcaption><span lang="en">Source speech</span><span lang="zh-CN">原声</span></figcaption></figure><figure><video controls preload="none" playsinline aria-label="VidDub replacement" poster="media/viddub.jpg" src="media/viddub.mp4"></video><figcaption><span lang="en">Replacement speech</span><span lang="zh-CN">替换语音</span></figcaption></figure>
+<figure><video controls preload="none" playsinline aria-label="VidDub source" poster="media/viddub.jpg" src="media/viddub-source.mp4"></video><figcaption>Source speech</figcaption></figure><figure><video controls preload="none" playsinline aria-label="VidDub replacement" poster="media/viddub.jpg" src="media/viddub.mp4"></video><figcaption>Replacement speech</figcaption></figure>
 </div>
-<div class="resources"><a href="https://law1223.github.io/viddub-project-page/"><span lang="en">Project page ↗</span><span lang="zh-CN">项目主页 ↗</span></a></div></article><article id="talkvid" class="demo"><h2>TalkVid</h2>
-<p><span lang="en">This five-second montage from the TalkVid dataset shows different speakers, poses and recording settings. The original clip is silent.</span><span lang="zh-CN">这段 5 秒无声合辑取自 TalkVid 数据集，展示了不同说话人、姿态与拍摄环境。</span></p>
-<figure><video controls playsinline preload="none" aria-label="TalkVid dataset samples" poster="media/talkvid-samples.jpg" src="media/talkvid-samples.mp4"></video><figcaption><span lang="en">Dataset examples from the official TalkVid project page.</span><span lang="zh-CN">样例来自 TalkVid 官方项目页。</span></figcaption></figure><div class="resources"><a href="https://freedomintelligence.github.io/talk-vid/"><span lang="en">Project page ↗</span><span lang="zh-CN">项目主页 ↗</span></a></div></article><article id="omnigen2" class="demo"><h2>OmniGen2</h2>
-<p><span lang="en">One image specifies the bird and the other specifies the room. The result places the bird in that setting.</span><span lang="zh-CN">一张参考图指定鸟，另一张指定房间。生成结果将鸟放进了对应的场景。</span></p>
+<div class="resources"><a href="https://law1223.github.io/viddub-project-page/">Project page ↗</a></div></article><article id="talkvid" class="demo"><h2>TalkVid</h2>
+<p>This five-second montage from the TalkVid dataset shows different speakers, poses and recording settings. The original clip is silent.</p>
+<figure><video controls playsinline preload="none" aria-label="TalkVid dataset samples" poster="media/talkvid-samples.jpg" src="media/talkvid-samples.mp4"></video><figcaption>Dataset examples from the official TalkVid project page.</figcaption></figure><div class="resources"><a href="https://freedomintelligence.github.io/talk-vid/">Project page ↗</a></div></article><article id="omnigen2" class="demo"><h2>OmniGen2</h2>
+<p>One image specifies the bird and the other specifies the room. The result places the bird in that setting.</p>
 <div class="trio">
-<figure><img src="media/bird.webp" alt="Subject"><figcaption><span lang="en">Subject</span><span lang="zh-CN">主体参考</span></figcaption></figure><figure><img src="media/room.webp" alt="Scene"><figcaption><span lang="en">Scene</span><span lang="zh-CN">场景参考</span></figcaption></figure><figure><img src="media/omnigen2.webp" alt="Output"><figcaption><span lang="en">Output</span><span lang="zh-CN">生成结果</span></figcaption></figure>
+<figure><img src="media/bird.webp" alt="Subject"><figcaption>Subject</figcaption></figure><figure><img src="media/room.webp" alt="Scene"><figcaption>Scene</figcaption></figure><figure><img src="media/omnigen2.webp" alt="Output"><figcaption>Output</figcaption></figure>
 </div>
-<div class="resources"><a href="https://vectorspacelab.github.io/OmniGen2/"><span lang="en">Project page ↗</span><span lang="zh-CN">项目主页 ↗</span></a></div></article><article id="alignvid" class="demo"><h2>AlignVid</h2>
-<p><span lang="en">The same text and reference image condition both runs. Compare FramePack with and without attention modulation.</span><span lang="zh-CN">两段视频使用相同文本和参考图，对照 FramePack 在加入注意力调制前后的结果。</span></p>
+<div class="resources"><a href="https://vectorspacelab.github.io/OmniGen2/">Project page ↗</a></div></article><article id="alignvid" class="demo"><h2>AlignVid</h2>
+<p>The same text and reference image condition both runs. Compare FramePack with and without attention modulation.</p>
 <div class="pair">
-<figure><video controls preload="none" playsinline aria-label="FramePack baseline" poster="media/align-baseline.jpg" src="media/align-baseline.mp4"></video><figcaption><span lang="en">FramePack</span><span lang="zh-CN">FramePack 基线</span></figcaption></figure><figure><video controls preload="none" playsinline aria-label="FramePack with AlignVid" poster="media/alignvid.jpg" src="media/alignvid.mp4"></video><figcaption><span lang="en">FramePack + AlignVid</span><span lang="zh-CN">FramePack + AlignVid</span></figcaption></figure>
+<figure><video controls preload="none" playsinline aria-label="FramePack baseline" poster="media/align-baseline.jpg" src="media/align-baseline.mp4"></video><figcaption>FramePack</figcaption></figure><figure><video controls preload="none" playsinline aria-label="FramePack with AlignVid" poster="media/alignvid.jpg" src="media/alignvid.mp4"></video><figcaption>FramePack + AlignVid</figcaption></figure>
 </div>
-<div class="resources"><a href="https://law1223.github.io/AlignVid/"><span lang="en">Project page ↗</span><span lang="zh-CN">项目主页 ↗</span></a></div></article><article class="demo" id="case-edits"><div class="study-copy">
+<div class="resources"><a href="https://law1223.github.io/AlignVid/">Project page ↗</a></div></article><article class="demo" id="case-edits"><div class="study-copy">
 <div class="meta">EditThinker</div>
 <h3>
-<span lang="en">Can an editor change the city and keep the street names?</span><span lang="zh-CN">换掉街景，路牌上的字还能保留吗？</span>
+Can an editor change the city and keep the street names?
 </h3>
-<p><span lang="en">The first edit adds a skyline but garbles both street names. After several rounds of visual critique and revised instructions, the fifth edit restores “Mt Lookout” and “North Park.” The underlying image editor stays fixed throughout.</span><span lang="zh-CN">第一轮成功换上了城市背景，两块路牌的文字却都变了。视觉语言模型逐轮检查图像、改写编辑指令，到第五轮，路牌上重新出现了“Mt Lookout”和“North Park”。整个过程中，图像编辑器的权重保持固定。</span></p>
+<p>The first edit adds a skyline but garbles both street names. After several rounds of visual critique and revised instructions, the fifth edit restores “Mt Lookout” and “North Park.” The underlying image editor stays fixed throughout.</p>
 <div class="credits">Hongyu Li, Manyuan Zhang, …, Yexin Liu, et al.</div>
 <div class="resources">
-<a href="https://appletea233.github.io/think-while-edit/"><span lang="en">Project ↗</span><span lang="zh-CN">项目 ↗</span></a><a href="https://arxiv.org/abs/2512.05965"><span lang="en">Paper ↗</span><span lang="zh-CN">论文 ↗</span></a>
+<a href="https://appletea233.github.io/think-while-edit/">Project ↗</a><a href="https://arxiv.org/abs/2512.05965">Paper ↗</a>
 </div>
 </div>
 <div class="study-media">
 <div class="case-frames">
-<figure><img src="media/street-source.webp" alt="Original road signs"><figcaption><span lang="en">Source</span><span lang="zh-CN">原图</span></figcaption></figure><figure><img src="media/street-first.webp" alt="First edit with garbled text"><figcaption><span lang="en">First edit</span><span lang="zh-CN">第一轮</span></figcaption></figure><figure><img src="media/street-fifth.webp" alt="Fifth edit with recovered street names"><figcaption><span lang="en">Fifth edit</span><span lang="zh-CN">第五轮</span></figcaption></figure>
+<figure><img src="media/street-source.webp" alt="Original road signs"><figcaption>Source</figcaption></figure><figure><img src="media/street-first.webp" alt="First edit with garbled text"><figcaption>First edit</figcaption></figure><figure><img src="media/street-fifth.webp" alt="Fifth edit with recovered street names"><figcaption>Fifth edit</figcaption></figure>
 </div>
 <div class="case-caption">
-<span lang="en">Frames from the project’s published editing trajectory.</span><span lang="zh-CN">取自项目公开的逐轮编辑对照图。</span>
+Frames from the project’s published editing trajectory.
 </div>
 </div></article><article class="demo" id="case-shots"><div class="study-copy">
 <div class="meta">VideoGen-of-Thought</div>
 <h3>
-<span lang="en">Keeping a character recognizable across 30 shots</span><span lang="zh-CN">30 次换镜后，还能认出同一个人物吗？</span>
+Keeping a character recognizable across 30 shots
 </h3>
-<p><span lang="en">The brief follows Marco, a chef who uncovers ancient secrets through cooking. The system expands the story into shot descriptions and carries character features from one shot into the next. Watch Marco’s face and clothing as the setting changes.</span><span lang="zh-CN">短片讲述厨师 Marco 在烹饪中发现古老秘密的故事。系统先展开故事、写出分镜描述，再把人物特征传递到后续镜头。播放时可以观察场景切换前后 Marco 的面容和服装。</span></p>
+<p>The brief follows Marco, a chef who uncovers ancient secrets through cooking. The system expands the story into shot descriptions and carries character features from one shot into the next. Watch Marco’s face and clothing as the setting changes.</p>
 <div class="credits">Mingzhe Zheng, Yongqi Xu, …, Yexin Liu, et al.</div>
 <div class="resources">
-<a href="https://cheliosoops.github.io/VGoT/"><span lang="en">Project ↗</span><span lang="zh-CN">项目 ↗</span></a><a href="https://arxiv.org/abs/2503.15138"><span lang="en">Paper ↗</span><span lang="zh-CN">论文 ↗</span></a>
+<a href="https://cheliosoops.github.io/VGoT/">Project ↗</a><a href="https://arxiv.org/abs/2503.15138">Paper ↗</a>
 </div>
 </div>
 <div class="study-media">
 <video controls playsinline preload="none" aria-label="VideoGen-of-Thought · Marco" poster="media/vgot-marco.jpg" src="media/vgot-marco.mp4"></video><div class="case-caption">
-<span lang="en">Marco · 60-second silent film from the project gallery</span><span lang="zh-CN">Marco · 项目公开的 60 秒无声短片</span>
+Marco · 60-second silent film from the project gallery
 </div>
 </div></article><article class="demo" id="case-goals"><div class="study-copy">
 <div class="meta">SolveEdit</div>
 <h3>
-<span lang="en">What counts as a clean room?</span><span lang="zh-CN">怎样判断房间清理对了？</span>
+What counts as a clean room?
 </h3>
-<p><span lang="en">The output clears the cans, wrappers and scraps from the blue carpet. The shopping bags and boxes by the door remain. SolveEdit scores the requested change and the preservation of unrelated objects separately.</span><span lang="zh-CN">输出图清走了蓝色地毯上的罐子、包装袋和纸屑，门边的购物袋与纸箱留在原处。SolveEdit 分别检查指定的清理是否完成，以及无关物品是否得到保留。</span></p>
+<p>The output clears the cans, wrappers and scraps from the blue carpet. The shopping bags and boxes by the door remain. SolveEdit scores the requested change and the preservation of unrelated objects separately.</p>
 <div class="credits">Wenjie Shu, Yexin Liu, Harold Haodong Chen, et al.</div>
 <div class="resources">
-<a href="https://wenjieshu.github.io/SolveEdit-project-page/"><span lang="en">Project ↗</span><span lang="zh-CN">项目 ↗</span></a><a href="https://arxiv.org/abs/2609.35504"><span lang="en">Paper ↗</span><span lang="zh-CN">论文 ↗</span></a>
+<a href="https://wenjieshu.github.io/SolveEdit-project-page/">Project ↗</a><a href="https://arxiv.org/abs/2609.35504">Paper ↗</a>
 </div>
 </div>
 <div class="study-media">
 <div class="case-frames two">
-<figure><img src="media/cleanup-input.webp" alt="Room before selective cleanup"><figcaption><span lang="en">Input</span><span lang="zh-CN">输入</span></figcaption></figure><figure><img src="media/cleanup-output.webp" alt="Room after selective cleanup"><figcaption><span lang="en">Generated edit</span><span lang="zh-CN">编辑结果</span></figcaption></figure>
+<figure><img src="media/cleanup-input.webp" alt="Room before selective cleanup"><figcaption>Input</figcaption></figure><figure><img src="media/cleanup-output.webp" alt="Room after selective cleanup"><figcaption>Generated edit</figcaption></figure>
 </div>
 <div class="case-caption">
-<span lang="en">Instruction-specified case from the SolveEdit benchmark.</span><span lang="zh-CN">来自 SolveEdit 基准的指令指定型案例。</span>
+Instruction-specified case from the SolveEdit benchmark.
 </div>
 </div></article><article id="scene-text" class="demo"><h2>When Semantics Mislead Vision</h2>
-<p><span lang="en">What text follows “DEUTSCHLAND” on the mural? Qwen2.5-VL-3B answers “Berlin.” With ZoomText and Grounded Layer Correction, the same model reads “BR.” This is the third example in Figure 6.</span><span lang="zh-CN">壁画上“DEUTSCHLAND”后面写着什么？Qwen2.5-VL-3B 回答“Berlin”。加入 ZoomText 和 Grounded Layer Correction 后，同一模型读出“BR”。见论文图 6 的第三个例子。</span></p>
-<figure><a href="media/scene-text-figure6.webp"><img loading="lazy" src="media/scene-text-figure6.webp" alt="Figure 6: four visual questions, baseline answers and corrected answers"></a><figcaption><span lang="en">Figure 6 from the NeurIPS 2025 paper. Click to enlarge.</span><span lang="zh-CN">NeurIPS 2025 论文图 6。点击查看大图。</span></figcaption></figure><div class="resources"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/63b96ace3e28465aff61918e77de2a00-Paper-Conference.pdf#page=10"><span lang="en">Original figure · p. 10 ↗</span><span lang="zh-CN">论文原图 · 第 10 页 ↗</span></a></div></article></main><footer class="wrap"><span>Yexin Liu</span><span>yliu292@connect.ust.hk</span></footer>
+<p>What text follows “DEUTSCHLAND” on the mural? Qwen2.5-VL-3B answers “Berlin.” With ZoomText and Grounded Layer Correction, the same model reads “BR.” This is the third example in Figure 6.</p>
+<figure><a href="media/scene-text-figure6.webp"><img loading="lazy" src="media/scene-text-figure6.webp" alt="Figure 6: four visual questions, baseline answers and corrected answers"></a><figcaption>Figure 6 from the NeurIPS 2025 paper. Click to enlarge.</figcaption></figure><div class="resources"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/63b96ace3e28465aff61918e77de2a00-Paper-Conference.pdf#page=10">Original figure · p. 10 ↗</a></div></article></main><footer class="wrap"><span>Yexin Liu</span><span>yliu292@connect.ust.hk</span></footer>
 </body>
 </html>
