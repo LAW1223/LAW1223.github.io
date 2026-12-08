@@ -3,90 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#fbfcfd">
-<meta name="description" content="Yexin Liu at HKUST. Multimodal understanding, image and video generation, and reward modeling.">
-<title>Demos · Yexin Liu</title>
-<link rel="stylesheet" href="style.css">
+<title>Publications · Yexin Liu</title>
+<meta http-equiv="refresh" content="0; url=publications.html">
+<link rel="canonical" href="https://law1223.github.io/publications.html">
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a><header><nav class="wrap"><a href="index.html">Home</a><a href="index.html#highlights">News</a><a href="publications.html">Publications</a><a href="demos.html" aria-current="page">Demos</a></nav></header>
-<main id="main" class="wrap"><h1>
-Research demos
-</h1>
-<div class="jump">
-<a href="#viddub">VidDub</a> <a href="#omnigen2">OmniGen2</a> <a href="#alignvid">AlignVid</a> <a href="#case-edits">EditThinker</a> <a href="#case-shots">VideoGen-of-Thought</a> <a href="#case-goals">SolveEdit</a><a href="#scene-text">Scene text</a>
-<a href="#talkvid">TalkVid</a>
-</div>
-<article id="viddub" class="demo"><h2>VidDub</h2>
-<p>Compare the original performance with the same speaker dubbed to a new recording. Play the clips with sound.</p>
-<div class="pair">
-<figure><video controls preload="none" playsinline aria-label="VidDub source" poster="media/viddub.jpg" src="media/viddub-source.mp4"></video><figcaption>Source speech</figcaption></figure><figure><video controls preload="none" playsinline aria-label="VidDub replacement" poster="media/viddub.jpg" src="media/viddub.mp4"></video><figcaption>Replacement speech</figcaption></figure>
-</div>
-<div class="resources"><a href="https://law1223.github.io/viddub-project-page/">Project page ↗</a></div></article><article id="talkvid" class="demo"><h2>TalkVid</h2>
-<p>This five-second montage from the TalkVid dataset shows different speakers, poses and recording settings. The original clip is silent.</p>
-<figure><video controls playsinline preload="none" aria-label="TalkVid dataset samples" poster="media/talkvid-samples.jpg" src="media/talkvid-samples.mp4"></video><figcaption>Dataset examples from the official TalkVid project page.</figcaption></figure><div class="resources"><a href="https://freedomintelligence.github.io/talk-vid/">Project page ↗</a></div></article><article id="omnigen2" class="demo"><h2>OmniGen2</h2>
-<p>One image specifies the bird and the other specifies the room. The result places the bird in that setting.</p>
-<div class="trio">
-<figure><img src="media/bird.webp" alt="Subject"><figcaption>Subject</figcaption></figure><figure><img src="media/room.webp" alt="Scene"><figcaption>Scene</figcaption></figure><figure><img src="media/omnigen2.webp" alt="Output"><figcaption>Output</figcaption></figure>
-</div>
-<div class="resources"><a href="https://vectorspacelab.github.io/OmniGen2/">Project page ↗</a></div></article><article id="alignvid" class="demo"><h2>AlignVid</h2>
-<p>The same text and reference image condition both runs. Compare FramePack with and without attention modulation.</p>
-<div class="pair">
-<figure><video controls preload="none" playsinline aria-label="FramePack baseline" poster="media/align-baseline.jpg" src="media/align-baseline.mp4"></video><figcaption>FramePack</figcaption></figure><figure><video controls preload="none" playsinline aria-label="FramePack with AlignVid" poster="media/alignvid.jpg" src="media/alignvid.mp4"></video><figcaption>FramePack + AlignVid</figcaption></figure>
-</div>
-<div class="resources"><a href="https://law1223.github.io/AlignVid/">Project page ↗</a></div></article><article class="demo" id="case-edits"><div class="study-copy">
-<div class="meta">EditThinker</div>
-<h3>
-Can an editor change the city and keep the street names?
-</h3>
-<p>The first edit adds a skyline but garbles both street names. After several rounds of visual critique and revised instructions, the fifth edit restores “Mt Lookout” and “North Park.” The underlying image editor stays fixed throughout.</p>
-<div class="credits">Hongyu Li, Manyuan Zhang, …, Yexin Liu, et al.</div>
-<div class="resources">
-<a href="https://appletea233.github.io/think-while-edit/">Project ↗</a><a href="https://arxiv.org/abs/2512.05965">Paper ↗</a>
-</div>
-</div>
-<div class="study-media">
-<div class="case-frames">
-<figure><img src="media/street-source.webp" alt="Original road signs"><figcaption>Source</figcaption></figure><figure><img src="media/street-first.webp" alt="First edit with garbled text"><figcaption>First edit</figcaption></figure><figure><img src="media/street-fifth.webp" alt="Fifth edit with recovered street names"><figcaption>Fifth edit</figcaption></figure>
-</div>
-<div class="case-caption">
-Frames from the project’s published editing trajectory.
-</div>
-</div></article><article class="demo" id="case-shots"><div class="study-copy">
-<div class="meta">VideoGen-of-Thought</div>
-<h3>
-Keeping a character recognizable across 30 shots
-</h3>
-<p>The brief follows Marco, a chef who uncovers ancient secrets through cooking. The system expands the story into shot descriptions and carries character features from one shot into the next. Watch Marco’s face and clothing as the setting changes.</p>
-<div class="credits">Mingzhe Zheng, Yongqi Xu, …, Yexin Liu, et al.</div>
-<div class="resources">
-<a href="https://cheliosoops.github.io/VGoT/">Project ↗</a><a href="https://arxiv.org/abs/2503.15138">Paper ↗</a>
-</div>
-</div>
-<div class="study-media">
-<video controls playsinline preload="none" aria-label="VideoGen-of-Thought · Marco" poster="media/vgot-marco.jpg" src="media/vgot-marco.mp4"></video><div class="case-caption">
-Marco · 60-second silent film from the project gallery
-</div>
-</div></article><article class="demo" id="case-goals"><div class="study-copy">
-<div class="meta">SolveEdit</div>
-<h3>
-What counts as a clean room?
-</h3>
-<p>The output clears the cans, wrappers and scraps from the blue carpet. The shopping bags and boxes by the door remain. SolveEdit scores the requested change and the preservation of unrelated objects separately.</p>
-<div class="credits">Wenjie Shu, Yexin Liu, Harold Haodong Chen, et al.</div>
-<div class="resources">
-<a href="https://wenjieshu.github.io/SolveEdit-project-page/">Project ↗</a><a href="https://arxiv.org/abs/2609.35504">Paper ↗</a>
-</div>
-</div>
-<div class="study-media">
-<div class="case-frames two">
-<figure><img src="media/cleanup-input.webp" alt="Room before selective cleanup"><figcaption>Input</figcaption></figure><figure><img src="media/cleanup-output.webp" alt="Room after selective cleanup"><figcaption>Generated edit</figcaption></figure>
-</div>
-<div class="case-caption">
-Instruction-specified case from the SolveEdit benchmark.
-</div>
-</div></article><article id="scene-text" class="demo"><h2>When Semantics Mislead Vision</h2>
-<p>What text follows “DEUTSCHLAND” on the mural? Qwen2.5-VL-3B answers “Berlin.” With ZoomText and Grounded Layer Correction, the same model reads “BR.” This is the third example in Figure 6.</p>
-<figure><a href="media/scene-text-figure6.webp"><img loading="lazy" src="media/scene-text-figure6.webp" alt="Figure 6: four visual questions, baseline answers and corrected answers"></a><figcaption>Figure 6 from the NeurIPS 2025 paper. Click to enlarge.</figcaption></figure><div class="resources"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/63b96ace3e28465aff61918e77de2a00-Paper-Conference.pdf#page=10">Original figure · p. 10 ↗</a></div></article></main><footer class="wrap"><span>Yexin Liu</span><span>yliu292@connect.ust.hk</span></footer>
-</body>
+<body><p><a href="publications.html">View publications</a></p></body>
 </html>
