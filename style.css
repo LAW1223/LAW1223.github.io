@@ -29,7 +29,15 @@ section{margin-top:38px}.sectitle{display:flex;align-items:baseline;justify-cont
 time,.jobdate,.date,.stamp,.role,.authors,.credits,.case-caption,figcaption{font-size:13px;color:var(--muted)}
 .type{border-radius:4px;background:#eaf1f9;color:#23568b;width:fit-content;padding:1px 7px;font-size:12px;font-weight:600}
 .news li:nth-child(2) .type{color:var(--green);background:#e4f2ed}.news li:nth-child(3) .type{background:#eeeaf5;color:#655082}
-.job,.dated li{display:grid;grid-template-columns:155px 1fr;gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}.jobdate,.date{padding-top:2px}.job p{font-size:15px;margin:4px 0 0}.job:last-child,.dated li:last-child,.pub:last-child{border-bottom:0}
+.job,.dated li{display:grid;grid-template-columns:155px 1fr;gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}.jobdate,.date{padding-top:2px}.job:last-child,.dated li:last-child,.pub:last-child{border-bottom:0}
+.job{grid-template-columns:166px minmax(0,1fr) minmax(264px,35%);align-items:baseline;padding:13px 0}
+.job .jobdate{padding:0;font-size:14px;font-variant-numeric:tabular-nums}
+.job .role{font-size:14px;color:var(--body)}
+@media(max-width:730px){
+  .job{grid-template-columns:166px minmax(0,1fr);gap:2px 16px}
+  .job .role{grid-column:2}
+}
+@media(max-width:650px){.job .role{grid-column:1}}
 .pub{display:grid;grid-template-columns:190px 1fr;align-items:center;gap:23px;padding:21px 0;border-bottom:1px solid var(--line)}
 .pub h3 a,.record h3 a{color:var(--ink)}.pub h3 a:hover,.record h3 a:hover{color:var(--blue)}
 .preview{border:1px solid var(--line);border-radius:7px;overflow:hidden;display:block;background:var(--soft)}
